@@ -1,6 +1,6 @@
 /* Guarda el juego en el celular para que funcione sin internet.
    Si cambiás algún archivo, subí el número de VERSION para que el celular baje lo nuevo. */
-const VERSION = 'robot-minero-1';
+const VERSION = 'robot-minero-3';
 const ARCHIVOS = ['./', 'index.html', 'niveles.js', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png',
   'fonts/exo-2-latin-500-normal.woff2', 'fonts/exo-2-latin-700-normal.woff2', 'fonts/exo-2-latin-800-normal.woff2'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting())); });
