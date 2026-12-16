@@ -1,0 +1,19 @@
+ROBOT MINERO - app para el celular (se instala desde una página de GitHub, sin Play Store)
+
+SUBIRLO A GITHUB (una sola vez)
+1. Entrar a github.com. Si ya tenés cuenta de la facu: "Sign in" > "Forgot password?" con tu mail.
+   Si no aparece ninguna cuenta con tus mails: "Sign up" y crear una nueva (gratis).
+2. Arriba a la derecha "+" > "New repository". Nombre: robot-minero. Dejarlo en "Public". "Create repository".
+3. En el repositorio nuevo: "uploading an existing file" (o "Add file" > "Upload files").
+   Arrastrar TODO el contenido de esta carpeta (los archivos y la carpeta fonts), no la carpeta robot_app entera.
+   Abajo: "Commit changes".
+4. "Settings" > "Pages" (menú de la izquierda). En "Branch" elegir "main" y "/ (root)" > "Save".
+5. Esperar 1 o 2 minutos. La dirección queda: https://TU-USUARIO.github.io/robot-minero/
+
+INSTALARLO EN EL CELULAR (Android)
+- Abrir esa dirección en Chrome. Tocar "Instalar como app" (o menú ⋮ > "Instalar app" / "Agregar a pantalla de inicio").
+- Queda el ícono del robot. Después funciona sin internet.
+
+SI SE CAMBIA ALGO DEL JUEGO
+- Subir los archivos nuevos al mismo repositorio y en sw.js cambiar VERSION (robot-minero-1 > robot-minero-2).
+- El celular baja lo nuevo la próxima vez que lo abra con internet. El avance de niveles no se pierde.
